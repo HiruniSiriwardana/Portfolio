@@ -1,0 +1,62 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid #ddd;
+
+}
+
+.navbar-logo{
+    display:flex;
+    align-items: center;
+    
+
+}
+
+.navbar-text{
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+}
+
+.navbar-links{
+    display: flex;
+    gap:20px;
+    list-style:none;
+    align-items: center;
+    
+}
+.nav-link{
+    text-decoration: none;
+    color:balck;
+    font-size: 15px;
+    font-weight: bold;
+
+}
+.active-link{
+    color:purple;
+}
+
+.nav-link:hover{
+    color:purple;
+}
+
+.admin-btn{
+    text-decoration: none;
+    color:black;
+    font-size:155px;
+    font-weight: bold;
+    border: 1px solid #ddd;
+    padding:1rem 2rem;
+    border-radius: 10px;
+}
+
+.admin-btn:hover{
+    background-color: purple;
+    color:thistle;
+    border: 1px solid purple;
+}
